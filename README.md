@@ -30,31 +30,7 @@ A passionate and detail-oriented Software Engineer with hands-on experience in b
 ---
 
 ## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-- JavaScript
-- Java
-
-### 🎨 Frontend
-- React.js
-- Next.js
-- Redux
-- HTML5
-- CSS3
-- Tailwind CSS
-- shadcn/ui
-
-### ⚙️ Backend & Databases
-- Node.js
-- Express.js
-- PostgreSQL
-- MongoDB
-- MySQL
-
-### 🧰 Tools & Platforms
-- Git & GitHub
-- Postman
-- Firebase
+![HTML5](https://img.icons8.com/color/48/000000/html-5.png) ![CSS3](https://img.icons8.com/color/48/000000/css3.png) ![Bootstrap](https://img.icons8.com/color/48/000000/bootstrap.png)![JavaScript](https://img.icons8.com/color/48/000000/javascript.png) ![React](https://img.icons8.com/color/48/000000/react-native.png) ![Node.js](https://img.icons8.com/color/48/000000/nodejs.png) ![Express](https://img.icons8.com/color/48/000000/express.png) ![MongoDB](https://img.icons8.com/color/48/000000/mongodb.png) ![MySQL](https://img.icons8.com/fluency/48/000000/mysql-logo.png) ![Java](https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png) ![VS Code](https://img.icons8.com/color/48/000000/visual-studio-code-2019.png) ![Eclipse](https://img.icons8.com/officel/48/000000/java-eclipse.png)
 
 ---
 
@@ -86,8 +62,8 @@ A passionate and detail-oriented Software Engineer with hands-on experience in b
 
 ## 📫 Connect With Me
 - 📧 Email: swatimishra7588@gmail.com  
-- 💼 LinkedIn: *(Add your LinkedIn profile link here)*  
-- 💻 GitHub: *(Add your GitHub profile link here)*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/swati-mishra-52a04b296/*  
+- 💻 GitHub: *https://github.com/swatimishra27*  
 
 ---
 
